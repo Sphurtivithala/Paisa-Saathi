@@ -1,0 +1,6 @@
+{
+  "name": "Paisa Saathi",
+  "description": "AI-powered UPI transaction management, reconciliation, and anomaly detection dashboard for small merchants and gig workers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
