@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Paisa Saathi — UPI Copilot for Small Merchants and Gig Workers
 
 Paisa Saathi is a financial analysis and transaction management dashboard built for small shopkeepers, local merchants, freelancers, and gig workers who receive digital payments via UPI.
@@ -49,3 +50,7 @@ uvicorn app.main:app --reload --port 8000
 ```
 
 To point the React frontend to the standalone FastAPI server, set `VITE_API_BASE_URL=http://localhost:8000/api` in `.env`.
+=======
+# Paisa-Saathi
+AI-powered personal finance management and expense tracking application
+>>>>>>> d1fcc96b1bf3a629002d7f18558f8a480cb3abca
